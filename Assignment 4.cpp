@@ -1,32 +1,30 @@
 #include<iostream>
-using namespace std;
 #include<string>
-class student{
+using namespace std;
+class bookstore{
   public:
-  string name;
-  int rno;
-  char div;
-  double attendance;
-  float marks;
-  
-  student(int rno,double attendance,float marks){
-    this->rno=rno;
-    this->attendance=attendance;
-    this->marks=marks;
+  string book_name;
+  char shelf;
+  int price;
+
+  bookstore(string book_name,char shelf,int price){
+    this->book_name=book_name;
+    this->shelf=shelf;
+    this->price=price;
   }
+
   void display(){
-    cout<<"name of student is: ";
-    cin>>name;
-    cout<<"enter your division: ";
-    cin>>div;
-    cout<<"rollno. is: "<<rno<<endl;
-    cout<<"attendane % of student is: "<<attendance<<endl;
-    cout<<"marks of student is: "<<marks;
+    cout<<"name of book: "<<book_name<<endl;
+    cout<<"book is in "<<shelf<<"shelf"<<endl;
+    cout<<"price of book: "<<price<<"$"<<endl;
   }
-  
 };
 int main(){
-  student s1(41,83.33,92.0);
-  s1.display();
+  bookstore b1 ("harry potter",'F',35);
+  bookstore b2("beautiful world",'B',20);
+  b1.display();
+  cout<<"---------------------------------------"<<endl;
+  b2.display();
   return 0;
+
 }
